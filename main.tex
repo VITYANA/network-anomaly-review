@@ -1,0 +1,70 @@
+\documentclass[12pt,a4paper]{extarticle}
+\input{preamble}
+\hypersetup{pdftitle={Сетевые аномалии и методы их обнаружения},pdfauthor={Виктор и Евгения}}
+\begin{document}
+\input{frontmatter/abstract}
+\clearpage
+\tableofcontents
+\clearpage
+
+\section{Предмет и методика обзора}\label{chapter:1}
+\input{sections/01-01-scope}
+\input{sections/01-02-sources}
+
+\section{Норма, виды отклонений и диагностика причин}\label{chapter:2}
+\input{sections/02-01-normality}
+\input{sections/02-02-congestion}
+\input{sections/02-03-failures}
+\input{sections/02-04-attacks}
+\input{sections/02-05-diagnosis}
+\input{sections/02-06-response}
+
+\section{Наблюдение, признаки и разметка}\label{chapter:3}
+\input{sections/03-01-metrics}
+\input{sections/03-02-aggregation}
+\input{sections/03-03-visibility}
+\input{sections/03-04-artifacts}
+\input{sections/03-05-labels}
+
+\section{Наборы данных и сценарии возврата режимов}\label{chapter:4}
+\input{sections/04-01-unsw}
+\input{sections/04-02-cidds}
+\input{sections/04-03-representativeness}
+\input{sections/04-04-recurrence}
+
+\addtocontents{toc}{\protect\newpage}
+\section{Обнаружение, адаптация и историческая память}\label{chapter:5}
+\input{sections/05-01-baselines}
+\input{sections/05-02-models}
+\input{sections/05-03-scales}
+\input{sections/05-04-drift}
+\input{sections/05-05-memory}
+\input{sections/05-06-threshold}
+\input{sections/05-07-feedback}
+\input{sections/05-08-explanation}
+
+\section{Проверка гипотез в эмулируемой сети}\label{chapter:6}
+\input{sections/06-01-emulation}
+\input{sections/06-02-background}
+\input{sections/06-03-control}
+\input{sections/06-04-repeatability}
+
+\section{Протокол оценки и эксплуатационная пригодность}\label{chapter:7}
+\input{sections/07-01-partition}
+\input{sections/07-02-metrics}
+\input{sections/07-03-alarms}
+\input{sections/07-04-uncertainty}
+\input{sections/07-05-resources}
+\input{sections/07-06-recovery}
+
+\section{Синтез результатов и открытые вопросы}\label{chapter:8}
+\input{sections/08-01-requirements}
+\input{sections/08-02-conclusions}
+
+\clearpage\phantomsection\addcontentsline{toc}{section}{Литература}
+\begingroup\small\raggedright
+\renewcommand{\refname}{Литература}
+\bibliographystyle{review}
+\bibliography{refs}
+\endgroup
+\end{document}
